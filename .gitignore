@@ -4,3 +4,9 @@
 /_*.php
 .DS_Store
 *.log
+
+# Arquivos internos de trabalho (nao publicar)
+/AGENTS.md
+/REGISTRO_ACOES.md
+/_tmp/
+/gestor-api-0.1.0-backup.zip
